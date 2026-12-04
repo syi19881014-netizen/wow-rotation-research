@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-03T07:11:38Z",
+  "collected_at_utc": "2026-12-04T07:53:30Z",
   "expansion": {
     "id": 7,
     "name": "Midnight"
@@ -17,88 +17,52 @@
       ]
     },
     {
-      "id": 55,
-      "name": "Mythic+ Season 2",
+      "id": 64,
+      "name": "Mythic+ Season 3 (PTR)",
       "frozen": false,
       "encounters": [
         {
-          "id": 12993,
-          "name": "Altar of Fangs"
+          "id": 161195,
+          "name": "Iron Docks"
         },
         {
-          "id": 12825,
-          "name": "Den of Nalorakk"
+          "id": 162811,
+          "name": "Magisters' Terrace"
         },
         {
-          "id": 61762,
-          "name": "Kings' Rest"
+          "id": 162874,
+          "name": "Maisara Caverns"
         },
         {
-          "id": 12813,
-          "name": "Murder Row"
+          "id": 112284,
+          "name": "Sanguine Depths"
         },
         {
-          "id": 112521,
-          "name": "Ruby Life Pools"
+          "id": 60725,
+          "name": "The Stonecore"
         },
         {
-          "id": 61877,
-          "name": "Temple of Sethraliss"
+          "id": 161841,
+          "name": "The Underrot"
         },
         {
-          "id": 12859,
-          "name": "The Blinding Vale"
+          "id": 63062,
+          "name": "Thraegar's Stand"
         },
         {
-          "id": 12923,
-          "name": "Voidscar Arena"
+          "id": 162451,
+          "name": "Uldaman: Legacy of Tyr"
         }
       ]
     },
     {
-      "id": 53,
-      "name": "The Venomous Abyss",
+      "id": 62,
+      "name": "The Gearhold (PTR)",
       "frozen": false,
       "encounters": [
         {
-          "id": 3470,
-          "name": "Nek'zali the Soulcoiler"
-        },
-        {
-          "id": 3445,
-          "name": "Entombed Sentinels"
-        },
-        {
-          "id": 3455,
-          "name": "Vashnik the Malignant"
-        },
-        {
-          "id": 3497,
-          "name": "The Lost Explorers"
-        },
-        {
-          "id": 3420,
-          "name": "Sszorak"
-        },
-        {
-          "id": 3421,
-          "name": "The Twin Fangs"
-        },
-        {
-          "id": 3429,
-          "name": "The Coiled Altar"
-        },
-        {
-          "id": 3492,
-          "name": "Ula'tek"
-        },
-        {
-          "id": 3379,
-          "name": "Nymrissa Wavecaller"
-        },
-        {
-          "id": 3513,
-          "name": "Kith'ix"
+          "id": 53549,
+          "name": "Noctinaxx"
         }
       ]
     }
