@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-04T20:47:01Z",
+  "collected_at_utc": "2026-12-05T07:41:20Z",
   "expansion": {
     "id": 7,
     "name": "Midnight"
@@ -17,59 +17,239 @@
       ]
     },
     {
-      "id": 64,
-      "name": "Mythic+ Season 3 (PTR)",
+      "id": 66,
+      "name": "Calibration Chamber (PTR)",
       "frozen": false,
       "encounters": [
         {
-          "id": 161195,
-          "name": "Iron Docks"
+          "id": 53741,
+          "name": "1 Enemy, 2 Minutes"
         },
         {
-          "id": 162811,
-          "name": "Magisters' Terrace"
+          "id": 53708,
+          "name": "1 Enemy, 3 Minutes"
         },
         {
-          "id": 162874,
-          "name": "Maisara Caverns"
+          "id": 53728,
+          "name": "1 Enemy, 5 Minutes"
         },
         {
-          "id": 112284,
-          "name": "Sanguine Depths"
+          "id": 53742,
+          "name": "2 Enemies, 2 Minutes, Stacked"
         },
         {
-          "id": 60725,
-          "name": "The Stonecore"
+          "id": 53725,
+          "name": "2 Enemies, 3 Minutes, Stacked"
         },
         {
-          "id": 161841,
-          "name": "The Underrot"
+          "id": 53729,
+          "name": "2 Enemies, 5 Minutes, Stacked"
         },
         {
-          "id": 63062,
-          "name": "Thraegar's Stand"
+          "id": 53746,
+          "name": "2 Enemies, 2 Minutes, Spread"
         },
         {
-          "id": 162451,
-          "name": "Uldaman: Legacy of Tyr"
+          "id": 53733,
+          "name": "2 Enemies, 3 Minutes, Spread"
+        },
+        {
+          "id": 53737,
+          "name": "2 Enemies, 5 Minutes, Spread"
+        },
+        {
+          "id": 53743,
+          "name": "3 Enemies, 2 Minutes, Stacked"
+        },
+        {
+          "id": 53726,
+          "name": "3 Enemies, 3 Minutes, Stacked"
+        },
+        {
+          "id": 53730,
+          "name": "3 Enemies, 5 Minutes, Stacked"
+        },
+        {
+          "id": 53747,
+          "name": "3 Enemies, 2 Minutes, Spread"
+        },
+        {
+          "id": 53734,
+          "name": "3 Enemies, 3 Minutes, Spread"
+        },
+        {
+          "id": 53738,
+          "name": "3 Enemies, 5 Minutes, Spread"
+        },
+        {
+          "id": 53744,
+          "name": "5 Enemies, 2 Minutes, Stacked"
+        },
+        {
+          "id": 53750,
+          "name": "5 Enemies, 3 Minutes, Stacked"
+        },
+        {
+          "id": 53731,
+          "name": "5 Enemies, 5 Minutes, Stacked"
+        },
+        {
+          "id": 53748,
+          "name": "5 Enemies, 2 Minutes, Spread"
+        },
+        {
+          "id": 53735,
+          "name": "5 Enemies, 3 Minutes, Spread"
+        },
+        {
+          "id": 53739,
+          "name": "5 Enemies, 5 Minutes, Spread"
+        },
+        {
+          "id": 53745,
+          "name": "8 Enemies, 2 Minutes, Stacked"
+        },
+        {
+          "id": 53727,
+          "name": "8 Enemies, 3 Minutes, Stacked"
+        },
+        {
+          "id": 53732,
+          "name": "8 Enemies, 5 Minutes, Stacked"
+        },
+        {
+          "id": 53749,
+          "name": "8 Enemies, 2 Minutes, Spread"
+        },
+        {
+          "id": 53736,
+          "name": "8 Enemies, 3 Minutes, Spread"
+        },
+        {
+          "id": 53740,
+          "name": "8 Enemies, 5 Minutes, Spread"
         }
       ]
     },
     {
-      "id": 62,
-      "name": "The Gearhold (PTR)",
+      "id": 65,
+      "name": "Calibration Chamber",
       "frozen": false,
       "encounters": [
         {
-          "id": 53549,
-          "name": "Noctinaxx"
+          "id": 3741,
+          "name": "1 Enemy, 2 Minutes"
+        },
+        {
+          "id": 3708,
+          "name": "1 Enemy, 3 Minutes"
+        },
+        {
+          "id": 3728,
+          "name": "1 Enemy, 5 Minutes"
+        },
+        {
+          "id": 3742,
+          "name": "2 Enemies, 2 Minutes, Stacked"
+        },
+        {
+          "id": 3725,
+          "name": "2 Enemies, 3 Minutes, Stacked"
+        },
+        {
+          "id": 3729,
+          "name": "2 Enemies, 5 Minutes, Stacked"
+        },
+        {
+          "id": 3746,
+          "name": "2 Enemies, 2 Minutes, Spread"
+        },
+        {
+          "id": 3733,
+          "name": "2 Enemies, 3 Minutes, Spread"
+        },
+        {
+          "id": 3737,
+          "name": "2 Enemies, 5 Minutes, Spread"
+        },
+        {
+          "id": 3743,
+          "name": "3 Enemies, 2 Minutes, Stacked"
+        },
+        {
+          "id": 3726,
+          "name": "3 Enemies, 3 Minutes, Stacked"
+        },
+        {
+          "id": 3730,
+          "name": "3 Enemies, 5 Minutes, Stacked"
+        },
+        {
+          "id": 3747,
+          "name": "3 Enemies, 2 Minutes, Spread"
+        },
+        {
+          "id": 3734,
+          "name": "3 Enemies, 3 Minutes, Spread"
+        },
+        {
+          "id": 3738,
+          "name": "3 Enemies, 5 Minutes, Spread"
+        },
+        {
+          "id": 3744,
+          "name": "5 Enemies, 2 Minutes, Stacked"
+        },
+        {
+          "id": 3750,
+          "name": "5 Enemies, 3 Minutes, Stacked"
+        },
+        {
+          "id": 3731,
+          "name": "5 Enemies, 5 Minutes, Stacked"
+        },
+        {
+          "id": 3748,
+          "name": "5 Enemies, 2 Minutes, Spread"
+        },
+        {
+          "id": 3735,
+          "name": "5 Enemies, 3 Minutes, Spread"
+        },
+        {
+          "id": 3739,
+          "name": "5 Enemies, 5 Minutes, Spread"
+        },
+        {
+          "id": 3745,
+          "name": "8 Enemies, 2 Minutes, Stacked"
+        },
+        {
+          "id": 3727,
+          "name": "8 Enemies, 3 Minutes, Stacked"
+        },
+        {
+          "id": 3732,
+          "name": "8 Enemies, 5 Minutes, Stacked"
+        },
+        {
+          "id": 3749,
+          "name": "8 Enemies, 2 Minutes, Spread"
+        },
+        {
+          "id": 3736,
+          "name": "8 Enemies, 3 Minutes, Spread"
+        },
+        {
+          "id": 3740,
+          "name": "8 Enemies, 5 Minutes, Spread"
         }
       ]
     }
   ],
   "rate_limit_before": {
     "limitPerHour": 3600,
-    "pointsSpentThisHour": 584,
-    "pointsResetIn": 1078
+    "pointsSpentThisHour": 1,
+    "pointsResetIn": 3600
   }
 }

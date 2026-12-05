@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checked_at_utc": "2026-12-04T20:47:00Z",
+  "checked_at_utc": "2026-12-05T07:41:19Z",
   "collector": "rogue_rankings_v0.2",
   "specs": [
     "Assassination",
@@ -34,8 +34,8 @@
   ],
   "rate_limit_after": {
     "limitPerHour": 3600,
-    "pointsSpentThisHour": 588.49,
-    "pointsResetIn": 1077
+    "pointsSpentThisHour": 5.61,
+    "pointsResetIn": 3599
   },
   "message": "Rogue ranking data collected successfully."
 }
