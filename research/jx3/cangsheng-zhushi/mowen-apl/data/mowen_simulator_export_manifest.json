@@ -1,0 +1,13 @@
+{
+  "source_file": "新建 DOCX 文档 (6).docx",
+  "tables": 19,
+  "rows_excluding_headers": 1976,
+  "columns": [
+    "日志",
+    "日志类型",
+    "buff列表",
+    "日志帧",
+    "日志秒"
+  ],
+  "source_note": "按原始Word表格顺序合并；保留source_table/source_row用于回溯。"
+}
