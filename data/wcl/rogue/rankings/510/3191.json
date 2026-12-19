@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-19T17:00:13Z",
+  "collected_at_utc": "2026-12-19T21:14:32Z",
   "expansion": {
     "id": 7,
     "name": "Midnight"
@@ -130154,7 +130154,7 @@
   },
   "rate_limit_after_query": {
     "limitPerHour": 3600,
-    "pointsSpentThisHour": 652.73,
-    "pointsResetIn": 714
+    "pointsSpentThisHour": 5.61,
+    "pointsResetIn": 3598
   }
 }
